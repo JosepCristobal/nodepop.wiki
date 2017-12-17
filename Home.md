@@ -6,7 +6,7 @@ Con esta API se puede comunicar con la app versión iOS y versión Android.
 
 0.0.1 Inicial estable
 
-## **Características principales**
+## **Características principales del app**
 
 La pantalla principal de la app mostrará una lista de anuncios y permitirá buscar y poner filtros por varios criterios,   por ello, en el API se han provisto de lo métodos necesarios para poder cumplir con estos requisitos.
 Cada anuncio mostrará los siguientes datos:
@@ -14,4 +14,14 @@ Cada anuncio mostrará los siguientes datos:
 * Si el artículo se vende o se busca.
 * Precio. Precio del artículo si es una oferta de venta. Precio que está dispuesto a pagar un solicitante que busca.
 * Foto del artículo. Sólo se permite una foto por artículo.
-* Tags del artículo. un artículo podrá ser catalogado con uno o varios de estos cuatro tags: work, lifestyle, motor y mobile
+* Tags del artículo. Un artículo podrá ser catalogado con uno o varios de estos cuatro tags: work, lifestyle, motor y mobile
+
+## **Características principales del API**
+*Sólo podrán acceder usuarios previamente registrados a través de un token previamente facilitado en la validación de usuarios.
+*El API proporciona servicios de registro de usuarios.
+*Las claves de usuario se guardarán de forma encriptada en la BBDD.
+*El API permite la creación, búsqueda con diferente filtros y paginación de los anuncios.
+*Se ha incorporado una característica de modificación y borrado de anuncios.
+*Tambien se ha incorporado el borrado de usuarios, no la modificación.
+
+
