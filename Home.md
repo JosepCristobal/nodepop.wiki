@@ -31,5 +31,12 @@ Cada anuncio mostrará los siguientes datos:
 * Todos los datos se recibirán en formato JSON
 * El API aceptará, según lo módulos, métodos GET, POST, PUT y DELETE
 
+## **Autenticación y seguridad**
+* La autenticación se realizará con JSON Web Token (jwtAuth).
+* La encriptación del password en la base de datos se ha realizado con bcrypt. La encriptación no es reversible.
+
+## **Rendimiento**
+* Se da la posibilidad de arrancar el servidor en modo lustre, pudiendo arrancar tantas instancias como cores tengamos en nuestro servidor
+
 
 
