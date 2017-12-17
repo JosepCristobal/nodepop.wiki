@@ -44,4 +44,4 @@ DELETE  (Parámetros en la query)
 ### *Observaciones*
 * No se admiten usuarios duplicados en su cuenta de email.
 * Existe validación del formato en el correo electrónico.
-* Pasamos los parametros en el body en formato x-www-form-urlencoded.
+* Pasamos los parametros en el body en formato x-www-form-urlencoded para las altas.
