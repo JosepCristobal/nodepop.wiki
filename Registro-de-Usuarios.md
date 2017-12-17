@@ -17,7 +17,7 @@ POST
 
 **Todos obligatorios**
 
-### *Método para Consulta de usuarios*
+## *Método para Consulta de usuarios*
 GET  (Parámetros en la query)
 
 ### *Parámetros consulta*
@@ -32,6 +32,14 @@ GET  (Parámetros en la query)
 * skip
 * sort
 * fields
+## *Método para Consulta de usuarios*
+DELETE  (Parámetros en la query)
+
+### *Parámetros para el borrado*
+* ':id' obligatorio con el id del registro del usuario en la BBDD.
+* token (Obligatorio).
+
+
 
 ### *Observaciones*
 * No se admiten usuarios duplicados en su cuenta de email.
