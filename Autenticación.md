@@ -1,1 +1,3 @@
 # **Autenticación**
+
+* Hacer login en el sistema para poder obtener un "token" que nos permita utilizar el API en todos los ámbitos que lo requiera.
