@@ -32,7 +32,7 @@ GET  (Parámetros en la query)
 * skip
 * sort
 * fields
-## *Método para Consulta de usuarios*
+## *Método para Borrado de usuarios*
 DELETE  (Parámetros en la query)
 
 ### *Parámetros para el borrado*
