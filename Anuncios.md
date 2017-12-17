@@ -52,6 +52,11 @@ DELETE  (Parámetros en la query)
 * ':id' obligatorio con el id del registro del usuario en la BBDD.
 * token (Obligatorio).
 
+## *Método para la modificación de Anuncios*
+PUT (Parámetros en la query)
 
+### *Parámetros para la modificación*
+* ':id' obligatorio con el id del registro del usuario en la BBDD.
+* token (Obligatorio).
 
 ### *Observaciones*
