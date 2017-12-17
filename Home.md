@@ -17,11 +17,11 @@ Cada anuncio mostrará los siguientes datos:
 * Tags del artículo. Un artículo podrá ser catalogado con uno o varios de estos cuatro tags: work, lifestyle, motor y mobile
 
 ## **Características principales del API**
-*Sólo podrán acceder usuarios previamente registrados a través de un token previamente facilitado en la validación de usuarios.
-*El API proporciona servicios de registro de usuarios.
-*Las claves de usuario se guardarán de forma encriptada en la BBDD.
-*El API permite la creación, búsqueda con diferente filtros y paginación de los anuncios.
-*Se ha incorporado una característica de modificación y borrado de anuncios.
-*Tambien se ha incorporado el borrado de usuarios, no la modificación.
+* Sólo podrán acceder usuarios previamente registrados a través de un token previamente facilitado en la validación de usuarios.
+* El API proporciona servicios de registro de usuarios.
+* Las claves de usuario se guardarán de forma encriptada en la BBDD.
+* El API permite la creación, búsqueda con diferente filtros y paginación de los anuncios.
+* Se ha incorporado una característica de modificación y borrado de anuncios.
+* Tambien se ha incorporado el borrado de usuarios, no la modificación.
 
 
