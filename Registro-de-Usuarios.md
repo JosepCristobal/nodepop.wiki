@@ -17,13 +17,22 @@ POST
 
 **Todos obligatorios**
 
-### *Método para alta*
-POST
+### *Método para Consulta de usuarios*
+GET  (Parámetros en la query)
 
-### *Parámetros*
+### *Parámetros consulta*
+* token (Obligatorio).
+**Los demás opcionales**
 * name
 * clave
 * email
+
+**Permite paginación, ordenación y elección de campos a retornar**
+* limit 
+* skip
+* sort
+* fields
+
 ### *Observaciones*
 * No se admiten usuarios duplicados en su cuenta de email.
 * Existe validación del formato en el correo electrónico.
