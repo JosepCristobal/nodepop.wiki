@@ -23,5 +23,13 @@ Cada anuncio mostrará los siguientes datos:
 * El API permite la creación, búsqueda con diferente filtros y paginación de los anuncios.
 * Se ha incorporado una característica de modificación y borrado de anuncios.
 * Tambien se ha incorporado el borrado de usuarios, no la modificación.
+* En la esta versión los lenguajes soportados son el inglés con alguna notación en español.
+* Los tags identifications para las búsquedas, sólo estarán en inglés.
+
+## **Acceso al API**
+* Todos los accesos se realizarán a través de http y sobre el puerto 3000 (http://localhost:3000).
+* Todos los datos se recibirán en formato JSON
+* El API aceptará, según lo módulos, métodos GET, POST, PUT y DELETE
+
 
 
