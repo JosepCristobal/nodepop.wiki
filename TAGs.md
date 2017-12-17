@@ -9,7 +9,9 @@
 GET
 
 ### *Parámetros*
-Sin parámetros
+* token 
+
+Obligatorio en la query
 
 
 ### *Observaciones*
