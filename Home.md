@@ -40,11 +40,10 @@ Cada anuncio mostrará los siguientes datos:
 * Para arrancar en modo cluster con múltiples instancias: $npm cluster.
 
 ## **Servicios proporcionados**
-* [Usuarios](https://github.com/JosepCristobal/nodepop/wiki/Registro-de-Usuarios)Usuarios (registro, consulta, borrado).
+* [Usuarios (registro, consulta, borrado).](https://github.com/JosepCristobal/nodepop/wiki/Registro-de-Usuarios)
 * Autenticación (email y clave):
 * Anuncios (consulta personalizada y paginada, modificación y baja).
 * Lista de Tags existentes.
-
 
 
 
