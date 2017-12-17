@@ -8,14 +8,10 @@ Con esta API se puede comunicar con la app versión iOS y versión Android.
 
 ## **Características principales**
 
-
-La   pantalla   principal   de   la   app   muestra   una   lista   de   anuncios   y   permite   tanto   buscar   como poner   filtros   por   varios   criterios,   por   tanto   la   API   a   desarrollar   deberá   proveer   los   métodos necesarios   para   esto.
-Cada   anuncio   mostrará   los   siguientes   datos:
-● Nombre   del   artículo,   un   anuncio   siempre   tendrá   un   solo   artículo
-● Si   el   artículo   se   vende   o   se   busca
-● Precio.   Será   el   precio   del   artículo   en   caso   de   ser   una   oferta   de   venta.   En   caso   de   que
-sea   un   anuncio   de   ‘se   busca’   será   el   precio   que   el   solicitante   estaría   dispuesto   a
-pagar
-● Foto   del   artículo.   Cada   anuncio   tendrá   solo   una   foto.
-● Tags   del   anuncio.   Podrá   contener   uno   o   varios   de   estos   cuatro:   work,   lifestyle,   motor
-y   mobile
+La pantalla principal de la app mostrará una lista de anuncios y permitirá buscar y poner filtros por varios criterios,   por ello, en el API se han provisto de lo métodos necesarios para poder cumplir con estos requisitos.
+Cada anuncio mostrará los siguientes datos:
+* Nombre del artículo.
+* Si el artículo se vende o se busca.
+* Precio. Precio del artículo si es una oferta de venta. Precio que está dispuesto a pagar un solicitante que busca.
+* Foto del artículo. Sólo se permite una foto por artículo.
+* Tags del artículo. un artículo podrá ser catalogado con uno o varios de estos cuatro tags: work, lifestyle, motor y mobile
