@@ -36,7 +36,16 @@ Cada anuncio mostrará los siguientes datos:
 * La encriptación del password en la base de datos se ha realizado con bcrypt. La encriptación no es reversible.
 
 ## **Rendimiento**
-* Se da la posibilidad de arrancar el servidor en modo lustre, pudiendo arrancar tantas instancias como cores tengamos en nuestro servidor
+* Se da la posibilidad de arrancar el servidor en modo lustre, pudiendo arrancar tantas instancias como cores tengamos en nuestro servidor. 
+* Para arrancar en modo cluster con múltiples instancias: $npm cluster.
+
+## **Servicios proporcionados**
+* Usuarios (registro, consulta, borrado).
+* Autenticación (email y clave):
+* Anuncios (consulta personalizada y paginada, modificación y baja).
+* Lista de Tags existentes.
+
+
 
 
 
