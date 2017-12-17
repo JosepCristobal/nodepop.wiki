@@ -7,4 +7,15 @@
 ### *URL*
 /apiv1/usuarios
 
-### *
+### *Método*
+POST
+
+### *Parámetros*
+* name
+* clave
+* email
+**Todos obligatorios**
+
+### *Observaciones*
+* No se admiten usuarios duplicados en su cuenta de email
+* Existe validación del formato en el correo electrónico.
