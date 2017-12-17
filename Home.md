@@ -41,10 +41,9 @@ Cada anuncio mostrará los siguientes datos:
 
 ## **Servicios proporcionados**
 * [Usuarios (registro, consulta, borrado).](https://github.com/JosepCristobal/nodepop/wiki/Registro-de-Usuarios)
-* Autenticación (email y clave):
-* Anuncios (consulta personalizada y paginada, modificación y baja).
-* Lista de Tags existentes.
-
+* [Autenticación (email y clave)](https://github.com/JosepCristobal/nodepop/wiki/Autenticación)
+* [Anuncios (consulta personalizada y paginada, modificación y baja).]
+* [Lista de Tags existentes.]
 
 
 
