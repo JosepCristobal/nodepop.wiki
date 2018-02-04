@@ -6,4 +6,13 @@ El servidor se ha actualizado a la última versión disponible y se han abierto 
 se han securizado los programas que dan servicio, no enseñando según que información que nos muestra por defecto.
 Para dar un plus de seguridad, se han instalado certificados de seguridad, para poder ofrecer todas las peticiones bajo páginas seguras https.
 
+### Software instalado
+* S.O. Ubuntu
+* Nginx como servidor de páginas estáticas y proxy inverso para servidor de aplicaciones.
+* Node como servidor de aplicaciones.
+* PM2 como gestor de procesos. Nos garantiza que la aplicación siempre esté operativa.
+* MongoDB como Base de Datos.
+* Jail2ban software de seguridad ante posibles intrusiones.
+
+
 https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
