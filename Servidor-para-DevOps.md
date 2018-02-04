@@ -42,4 +42,4 @@ Para dar un plus de seguridad, se han instalado certificados de seguridad, para 
  #### Acceso a imagen estática de Node a través de Nginx
   * https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
 
-Nota: Todas las peticiones http se redimirán a https
+Nota: Todas las peticiones http se redirigirán a https
