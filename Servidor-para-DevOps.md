@@ -30,5 +30,14 @@ Para dar un plus de seguridad, se han instalado certificados de seguridad, para 
 * Nodepop programa para la gestión de una tienda de artículos de segunda mano (API).
 * Certboot para la gestión de certificados de seguridad.
 
+### Accesos a la aplicación/API
+ #### Páginas estáticas:
+  * pepetrans.com
+  * www.pepetrans.com
+  * Ip pública : 35.178.11.9
+ 
+ #### Acceso API Nodepop
+  * node.pepetrans.com
 
-https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
+ #### Acceso a imagen estática de Node a través de Nginx
+  * https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
