@@ -2,9 +2,14 @@
 
 Para el desarrollo de esta práctica y despliegue de la aplicación Nodepop, se ha creado una máquina específica para ello.
 El proveedor escogido ha sido AWS y las características de la máquina son: Sistema operativo Ubuntu, con 8Gb de HD e IP pública para poder vincular dominios.
-El servidor se ha actualizado a la última versión disponible y se han abierto sólo los puertos necesarios, a través del firewall, para poder dar el servicio. También se han securizado los accesos, instalando el software de jail2band. Así mismo
-se han securizado los programas que dan servicio, no enseñando según que información que nos muestra por defecto.
+El servidor se ha actualizado a la última versión disponible y se han abierto sólo los puertos necesarios, a través del firewall, para poder dar el servicio. 
+También se han securizado los accesos, instalando el software de jail2band. 
+Así mismo se han securizado los programas que dan servicio, no enseñando según que información que nos muestra por defecto.
 Para dar un plus de seguridad, se han instalado certificados de seguridad, para poder ofrecer todas las peticiones bajo páginas seguras https.
+
+### Arquitectura del servicio.
+* Se utiliza Node como servidor de aplicaciones y utilizamos PM2 como gestor de procesos, para mantener el servicio siempre activo. Node se arranca siempre junto al S.O., al igual que Mongodb, Nginx y PM2.
+* Se utiliza Nginx como proxy inverso, para recibir las peticiones http y https y derivarlas a Node. 
 
 ### Software instalado
 * S.O. Ubuntu
@@ -13,6 +18,9 @@ Para dar un plus de seguridad, se han instalado certificados de seguridad, para 
 * PM2 como gestor de procesos. Nos garantiza que la aplicación siempre esté operativa.
 * MongoDB como Base de Datos.
 * Jail2ban software de seguridad ante posibles intrusiones.
+* NVM para el control de versiones a ejecutar de Node.
+* Nodepop programa para la gestión de una tienda de artículos de segunda mano (API).
+* Certboot para la gestión de certificados de seguridad.
 
 
 https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
