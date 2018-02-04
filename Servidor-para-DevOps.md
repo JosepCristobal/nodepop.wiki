@@ -8,8 +8,16 @@ Así mismo se han securizado los programas que dan servicio, no enseñando segú
 Para dar un plus de seguridad, se han instalado certificados de seguridad, para poder ofrecer todas las peticiones bajo páginas seguras https.
 
 ### Arquitectura del servicio.
-* Se utiliza Node como servidor de aplicaciones y utilizamos PM2 como gestor de procesos, para mantener el servicio siempre activo. Node se arranca siempre junto al S.O., al igual que Mongodb, Nginx y PM2.
-* Se utiliza Nginx como proxy inverso, para recibir las peticiones http y https y derivarlas a Node. 
+ * Se utiliza Node como servidor de aplicaciones y utilizamos PM2 como gestor de procesos, para mantener el servicio siempre
+   activo. Node se arranca siempre junto al S.O., al igual que Mongodb, Nginx y PM2.
+ 
+* Se utiliza Nginx como proxy inverso, para recibir las peticiones http y https y derivarlas a Node.
+
+* Los archivos estáticos de la aplicación, como imágenes, css, etc. son servidos por Nginx aunque pertenezcan al servidor 
+  de aplicaciones de Node. Para poder distinguir los que pertenecen al servidor de aplicaciones, les hemos añadido una
+  cabecera http con el valor X-Owner:JosepCristobal.
+  Para poder realizar la prueba adjuntamos este link: 
+     https://node.pepetrans.com/images/Anuncios/iPhone5S.jpg
 
 ### Software instalado
 * S.O. Ubuntu
